@@ -1,8 +1,8 @@
-Trung tam tieng Anh Da Nang uy tin, chat luong cao IPI Vietnam co moi truong dao tao Anh ngu dat chuan de hoc vien co duoc ket qua hoc tap tot nhat.
+[Trung tam tieng anh da nang](https://ipi.edu.vn/trung-tam-tieng-anh-tai-da-nang/) uy tin, chat luong cao IPI Vietnam co moi truong dao tao Anh ngu dat chuan de hoc vien co duoc ket qua hoc tap tot nhat.
 Voi nhung tieu chuan ve dao tao Anh ngu cho nhieu cap do hoc khac nhau, Quy hoc vien co the hoan toan co the yen tam theo hoc tai trung tam dao tao tieng Anh cua IPI. 
 Gioi thieu Trung tam tieng Anh tai Da Nang chat luong cao - IPI Vietnam
 Cac bac phu huynh hay hoc vien dang tim kiem mot moi truong hoc tieng Anh ly tuong tai Da Nang thi khong the bo qua IPI Vietnam - Trung tam Anh ngu uy tin tai Da Nang.
-IPI Vietnam cung la mot trong so nhung Trung tam tieng Anh thieu nhi Da Nang co moi truong hoc tieng Anh toan dien nhat.
+IPI Vietnam cung la mot trong so nhung [Trung tam tieng Anh thieu nhi Da Nang](https://ipi.edu.vn/trung-tam-tieng-anh-thieu-nhi-tai-da-nang/) co moi truong hoc tieng Anh toan dien nhat.
 Voi doi ngu 100% giao vien la nguoi ban ngu truc tiep giang day, giup cac hoc vien phat trien nhanh chong tu duy ngon ngu va tu tin giao tiep tieng Anh mot cach tot nhat.
 Cac tieu chuan toi thieu cua mot Trung tam Anh ngu chat luong tot nhu:
 Su dung 100% tieng Anh khi giang day, giao tiep trong lop hoc.
@@ -27,7 +27,7 @@ Doi ngu giao vien giang day dat chuan quoc te
 - Doi ngu giao vien giang day nguoi ban ngu tu My, Canada, Uc, Anh... co trinh do cao voi cac chung chi dao tao theo chuan quoc te nhu: chung chi giang day Quoc te TESOL, TEFL va IELST 8.0+.
 - Voi doi ngu giao vien ban ngu voi am dieu chuan giong ban dia se giup hoc vien chinh lai cach phat am theo dung chuan.
 - Co nhieu kinh nghiem lam viec trong linh vuc giao duc, dao tao quoc te.
-Co so vat chat cua Trung tam Anh ngu Da Nang IPI Vietnam
+Co so vat chat cua Trung tam Anh ngu Da Nang [IPI Vietnam](https://ipi.edu.vn/)
 - Co so vat chat, moi truong hoc duoc thiet ke nang dong, sang tao theo tieu chuan quoc te, phu hop voi tung do tuoi va tung cap do hoc tap.
 - Lop hoc duoc trang bi cac thiet bi ho tro giang day tien tien, hien dai giup giao vien va hoc vien co nhung gio hoc that thoai mai nhat.
 - Phong doc sach voi +200 dau sach tieng Anh ve ky nang song, van hoc, truyen giao duc…
@@ -63,7 +63,7 @@ TRUNG TAM NGOAI NGU IPI VIETNAM
 Dia chi: 360 Nguyen Tri Phuong, Quan Hai Chau, Thanh pho Da Nang 
 Dien thoai: 0905899229 
 Trung tam tieng Anh Da Nang IPI Vietnam luon san sang dong hanh cung Quy hoc vien de phat trien su nghiep hoc tap Anh ngu mot cach bai ban, hieu qua nhat!
-Xem them tai: https://ipi.edu.vn/trung-tam-tieng-anh-tai-da-nang/
+Xem them tai: [https://ipi.edu.vn/trung-tam-tieng-anh-tai-da-nang/](https://ipi.edu.vn/trung-tam-tieng-anh-tai-da-nang/)
 
 
 
